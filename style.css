@@ -1,0 +1,64 @@
+/* Body and Container styling for general appearance */
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto; /* This centers the whole content container on the page */
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Styling for Headings and Paragraphs */
+h1 {
+    color: #4a4a4a;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Styling for the List */
+ul li {
+    margin-bottom: 10px;
+}
+
+/* Image Styling */
+img {
+    max-width: 100%; /* Ensures images fit within the container */
+    height: auto;
+    border-radius: 5px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+/* 🎯 THIS IS HOW WE CENTER AN IMAGE 🎯 */
+/* We applied the class "center-image" to the first image in the HTML */
+.center-image {
+    display: block; /* Images are inline by default; making them block-level allows auto margins to work */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Optional styling for other images */
+.side-image {
+    border: 1px solid #ddd;
+    padding: 5px;
+}
+
+/* Styling for the link */
+a {
+    color: #007BFF;
+    text-decoration: none;
+    display: block;
+    margin-top: 20px;
+}
